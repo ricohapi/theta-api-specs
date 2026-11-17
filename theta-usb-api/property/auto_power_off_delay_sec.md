@@ -15,7 +15,7 @@ Refer to [`0xD802 AutoPowerOffDelay`](./auto_power_off_delay.md) for THETA SC/S.
 | 1 | Property Code | 2 | UINT16 | `0xD81B` |
 | 2 | Datatype | 2 | UINT16 | `0x0006` (UINT32) |
 | 3 | Get/Set | 1 | UINT8 | `0x01` (GET/SET) |
-| 4 | Default Value | 4 | UINT32 | `64800` (18 hours) |
+| 4 | Default Value | 4 | UINT32 | `28800` (8 hours) for THETA X/Z1<br>`64800` (18 hours) for THETA V |
 | 5 | Current Value | 4 | UINT32 | <sup>\*1</sup> |
 | 6 | Form Flag | 1 | UINT8 | `0x01` (Range) |
 | 7 | Minimum Value | 4 | UINT32 | `0` (OFF) |

@@ -9,7 +9,7 @@ Can be acquired by [camera.getOptions](../commands/camera.get_options.md) and se
 
 | X | Z1 | V | SC | S |
 |:--|:--|:--|:--|:--|
-| v2.61.0 and later | -- | -- | -- | -- |
+| v2.61.0 and later | v3.80.2 and later | -- | -- | -- |
 
 ### Support value
 
@@ -18,6 +18,6 @@ Can be acquired by [camera.getOptions](../commands/camera.get_options.md) and se
 | `off` | Power off |
 | `on`  | Power on  |
 | `powerSaving` | Power on, power saving mode. Camera is closed. \*1 |
-| `silentMode`  | Power on, silent mode. LCD/LED is turned off. \*1  |
+| `silentMode`  | Power on, silent mode. Display and LEDs are turned off. \*1  |
 
 \*1 : Unavailable parameter when plugin is running. In this case, `invalidParameterValue` error will be returned.  

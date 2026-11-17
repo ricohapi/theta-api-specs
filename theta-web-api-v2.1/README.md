@@ -18,6 +18,7 @@
 [OpenPluginPage](./protocols/open_plugin_page.md)  
 [Errors](./protocols/errors.md)  
 [EventLog](./protocols/event_log.md)  
+[EraseLog](./protocols/erase_log.md)  
 
 #### Commands
 
