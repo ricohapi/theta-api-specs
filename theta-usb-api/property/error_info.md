@@ -41,12 +41,14 @@ Returns error information.
 | `0x08000000` | Internal memory access error || Occurs when the internal memory of the camera cannot be accessed. | Rebooting the camera may help |
 | `0x20000000` | Miscellaneous error || An error other than those listed above. | Rebooting the camera may help |
 | `0x40000000` | Charging error || Occurs when a USB charging error is detected. The camera powers off when this error occurs. | Check the USB cable or charger |
+| `0x00080000`<sup>\*6</sup> | BATTERY_TEMPERATURE_CHARGE_STOP | ✓ | Charging is stopped due to an abnormal battery temperature. | Return the battery to a room-temperature environment |
 | `0x00100000`<sup>\*1</sup> | Board temperature warning | ✓ | Occurs when the internal temperature of the camera approaches the upper limit. | Allow the camera to cool |
 | `0x80000000` | Board temperature error || Occurs when the internal temperature of the camera exceeds the upper limit. The camera powers off when this error occurs. | Allow the camera to cool |
 | `0x00200000` | Battery temperature error || Occurs when the battery temperature exceeds the upper limit. The camera powers off when this error occurs. | Allow the camera to cool |
 
 <sup>\*1</sup>THETA X firmware v1.40.0 and later  
 <sup>\*2</sup>THETA X firmware v2.40.0 and later  
+<sup>\*6</sup>THETA X firmware v2.95.2 and later  
 
 #### THETA Z1 and earlier
 

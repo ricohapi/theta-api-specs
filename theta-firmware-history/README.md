@@ -1,5 +1,15 @@
 # THETA Firmware History
 
+## THETA X firmware v2.95.2 (2026.12.01)
+
+### WebAPI
+
+* [State](../theta-web-api-v2.1/protocols/state.md) : Add `BATTERY_TEMPERATURE_CHARGE_STOP` error
+
+### USB-API
+
+* [0xD006 ErrorInfo](../theta-usb-api/property/error_info.md) : Add `BATTERY_TEMPERATURE_CHARGE_STOP` (`0x00080000`) error
+
 ## THETA Z1 firmware v3.80.2 (2026.12.01)
 
 ### WebAPI

@@ -98,12 +98,14 @@ Error information of the camera
 | INTERNAL\_MEM\_ACCESS\_FAIL | | Internal memory access error | Reboot the camera may help |
 | UNEXPECTED\_ERROR   | | Undefined error | Reboot the camera may help |
 | BATTERY\_CHARGE\_FAIL | | Charging error | Check USB cable or charger |
+| BATTERY\_TEMPERATURE\_CHARGE\_STOP \*3 | ✓ | Charging is stopped due to an abnormal battery temperature. | Return the battery to a room-temperature environment |
 | HIGH\_TEMPERATURE\_WARNING \*1 | ✓ | (Board) temperature warning | Cool the camera |
 | HIGH\_TEMPERATURE          | | (Board) temperature error | Cool the camera |
 | BATTERY\_HIGH\_TEMPERATURE | | Battery temperature error | Cool the camera |
 
 \*1 RICOH THETA X firmware v1.40.0 and later  
-\*2 RICOH THETA X firmware v2.40.0 and later
+\*2 RICOH THETA X firmware v2.40.0 and later  
+\*3 RICOH THETA X firmware v2.95.2 and later  
 
 #### RICOH THETA Z1 and earlier
 
