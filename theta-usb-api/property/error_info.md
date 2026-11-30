@@ -41,12 +41,14 @@ Returns error information.
 | `0x08000000` | Internal memory access error || Occurs when the internal memory of the camera cannot be accessed. | Rebooting the camera may help |
 | `0x20000000` | Miscellaneous error || An error other than those listed above. | Rebooting the camera may help |
 | `0x40000000` | Charging error || Occurs when a USB charging error is detected. The camera powers off when this error occurs. | Check the USB cable or charger |
+| `0x00080000`<sup>\*6</sup> | BATTERY_TEMPERATURE_CHARGE_STOP | ✓ | Charging is stopped due to an abnormal battery temperature. | Return the battery to a room-temperature environment |
 | `0x00100000`<sup>\*1</sup> | Board temperature warning | ✓ | Occurs when the internal temperature of the camera approaches the upper limit. | Allow the camera to cool |
 | `0x80000000` | Board temperature error || Occurs when the internal temperature of the camera exceeds the upper limit. The camera powers off when this error occurs. | Allow the camera to cool |
 | `0x00200000` | Battery temperature error || Occurs when the battery temperature exceeds the upper limit. The camera powers off when this error occurs. | Allow the camera to cool |
 
 <sup>\*1</sup>THETA X firmware v1.40.0 and later  
 <sup>\*2</sup>THETA X firmware v2.40.0 and later  
+<sup>\*6</sup>THETA X firmware v2.95.2 and later  
 
 #### THETA Z1 and earlier
 
@@ -57,6 +59,7 @@ Returns error information.
 | `0x00000008` | Clock not set | ✓ | Occurs when the internal clock of the camera has not been set. | Set the date and time via API |
 | `0x00000010` | Electronic compass error | ✓ | Occurs when an error is detected in the electronic compass. | Move the camera in a figure-eight (∞) pattern |
 | `0x00000800`<sup>\*3</sup> | Plugin boot error | ✓ | Plugin startup warning (IoT technical standards compliance). | Disconnect from the internet |
+| `0x00080000`<sup>\*5</sup> | BATTERY_TEMPERATURE_CHARGE_STOP | ✓ | Charging is stopped due to an abnormal battery temperature. | Return the battery to a room-temperature environment |
 | `0x00100000`<sup>\*4</sup> | Board temperature warning | ✓ | Occurs when the internal temperature of the camera approaches the upper limit. | Allow the camera to cool |
 | `0x00400000` | Shooting hardware failure || Occurs when a failure is detected in shooting-related hardware. | Rebooting the camera may help |
 | `0x08000000` | Internal memory access error || Occurs when the internal memory of the camera cannot be accessed. | Rebooting the camera may help |
@@ -67,3 +70,4 @@ Returns error information.
 
 <sup>\*3</sup>Only for THETA Z1  
 <sup>\*4</sup>THETA Z1 firmware v2.20.3 and later  
+<sup>\*5</sup>THETA Z1 firmware v3.80.2 and later  

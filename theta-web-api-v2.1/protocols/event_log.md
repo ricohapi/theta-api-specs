@@ -26,13 +26,13 @@ None.
 Sample
 
 ```
-[2025/07/01 11:30:00] [Button] Power On
-[2025/07/01 11:30:15] [NTP] set 2025:07:01 11:30:20
-[2025/07/01 11:30:30] [USB] MTP connected
-[2025/07/01 11:30:45] [USB] MTP disconnected
-[2025/07/01 12:00:00] [Button] [Image] takePicture
-[2025/07/01 12:00:05] [SaveFile] 100RICOH/R0010001.JPG
-[2025/07/01 12:00:10] [Button] [Video] startCapture
-[2025/07/01 12:00:20] [Button] [Video] stopCapture
-[2025/07/01 12:00:22] [SaveFile] 100RICOH/R0010002.MP4
+[2025-07-01T11:30:00+09:00] [Button] Power On
+[2025-07-01T11:30:15+09:00] [NTP] set 2025:07:01 11:30:20
+[2025-07-01T11:30:30+09:00] [USB] MTP connected
+[2025-07-01T11:30:45+09:00] [USB] MTP disconnected
+[2025-07-01T12:00:00+09:00] [Button] [Image] takePicture
+[2025-07-01T12:00:05+09:00] [SaveFile] 100RICOH/R0010001.JPG
+[2025-07-01T12:00:10+09:00] [Button] [Video] startCapture
+[2025-07-01T12:00:20+09:00] [Button] [Video] stopCapture
+[2025-07-01T12:00:22+09:00] [SaveFile] 100RICOH/R0010002.MP4
 ```

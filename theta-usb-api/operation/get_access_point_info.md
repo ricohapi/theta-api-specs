@@ -30,8 +30,9 @@ Returns the detailed access point information used in client mode.
 | 3 | Security | Variable | String | Authentication mode<br>`none`, `WEP`, `WPA/WPA2 PSK` |
 | 4 | Connection Priority | 1 | UINT8 | `1` to `5` |
 | 5 | IP Address Allocation | 1 | UINT8 | `0`: Dynamic<br>`1`: Static |
-| 6 | IP Address | 4 | UINT32 | IP address assigned to camera<sup>\*2</sup> |
-| 7 | Subnet Mask | 4 | UINT32 | Subnet mask<sup>\*2</sup> |
-| 8 | Default Gateway | 4 | UINT32 | Default gateway<sup>\*2</sup> |
+| 6 | IP Address | 8 | AUINT8 | IP address assigned to camera<sup>\*2</sup><sup>\*3</sup> |
+| 7 | Subnet Mask | 8 | AUINT8 | Subnet mask<sup>\*2</sup><sup>\*3</sup> |
+| 8 | Default Gateway | 8 | AUINT8 | Default gateway<sup>\*2</sup><sup>\*3</sup> |
 
 <sup>\*2</sup>This can be acquired when IP Address Allocation is `1`.  
+<sup>\*3</sup>Array of 4 UINT8 elements: the number of elements (UINT32, always `4`) followed by each octet of the address in order.<br>Example: `192.168.1.50` is `04 00 00 00 C0 A8 01 32`.  

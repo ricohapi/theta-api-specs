@@ -53,6 +53,7 @@ The base specifications can be obtained from [MTP 1.1 Specifications Document](h
 [0x99C2 GetEthernetProxy](./operation/get_ethernet_proxy.md)  
 [0x99C3 SetEthernetProxy](./operation/set_ethernet_proxy.md)  
 [0x99C4 SetEthernetProxyPassword](./operation/set_ethernet_proxy_password.md)  
+[0x99C5 GetLog](./operation/get_log.md)  
 
 ### Event
 
